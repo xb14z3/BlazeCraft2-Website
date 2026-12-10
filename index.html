@@ -13,7 +13,7 @@
   <div class="wrap">
     <h1>BlazeCraft2</h1>
     <p class="tag">A 2D sandbox survival game with procedural worlds, character progression, base automation and open-space exploration.</p>
-    <a class="btn" href="#download">Download v0.0.2</a>
+    <a class="btn" href="#download">Download v0.0.3</a>
     <a class="btn alt" href="https://github.com/xb14z3/BlazeCraft2-Website/releases">All releases</a>
   </div>
 </header>
@@ -94,30 +94,53 @@
 
 <section id="download">
   <h2>Download</h2>
-  <p>Version 0.0.2. Download the file for your system, extract it and start the game. Everything it needs is bundled.</p>
+  <p>Version 0.0.3. Download the file for your system, extract it and start the game. Everything it needs is bundled.</p>
   <table>
     <tr><th>System</th><th>Package</th><th>Checksum</th></tr>
     <tr>
+      <td>Windows 10/11 (64-bit)</td>
+      <td><a href="https://github.com/xb14z3/BlazeCraft2-Website/releases/download/v0.0.3/BlazeCraft2-0.0.3-Windows-x64.zip">BlazeCraft2-0.0.3-Windows-x64.zip</a> (15.1 MB)</td>
+      <td><a href="https://github.com/xb14z3/BlazeCraft2-Website/releases/download/v0.0.3/BlazeCraft2-0.0.3-Windows-x64.zip.sha256">.sha256</a></td>
+    </tr>
+    <tr>
       <td>macOS on Apple Silicon (M1 or later)</td>
-      <td><a href="https://github.com/xb14z3/BlazeCraft2-Website/releases/download/v0.0.2/BlazeCraft2-0.0.2-macOS-arm64.zip">BlazeCraft2-0.0.2-macOS-arm64.zip</a> (10.6 MB)</td>
-      <td><a href="https://github.com/xb14z3/BlazeCraft2-Website/releases/download/v0.0.2/BlazeCraft2-0.0.2-macOS-arm64.zip.sha256">.sha256</a></td>
+      <td><a href="https://github.com/xb14z3/BlazeCraft2-Website/releases/download/v0.0.3/BlazeCraft2-0.0.3-macOS-arm64.zip">BlazeCraft2-0.0.3-macOS-arm64.zip</a> (10.6 MB)</td>
+      <td><a href="https://github.com/xb14z3/BlazeCraft2-Website/releases/download/v0.0.3/BlazeCraft2-0.0.3-macOS-arm64.zip.sha256">.sha256</a></td>
     </tr>
     <tr>
       <td>macOS on Intel</td>
-      <td><a href="https://github.com/xb14z3/BlazeCraft2-Website/releases/download/v0.0.2/BlazeCraft2-0.0.2-macOS-x64.zip">BlazeCraft2-0.0.2-macOS-x64.zip</a> (11.2 MB)</td>
-      <td><a href="https://github.com/xb14z3/BlazeCraft2-Website/releases/download/v0.0.2/BlazeCraft2-0.0.2-macOS-x64.zip.sha256">.sha256</a></td>
+      <td><a href="https://github.com/xb14z3/BlazeCraft2-Website/releases/download/v0.0.3/BlazeCraft2-0.0.3-macOS-x64.zip">BlazeCraft2-0.0.3-macOS-x64.zip</a> (11.2 MB)</td>
+      <td><a href="https://github.com/xb14z3/BlazeCraft2-Website/releases/download/v0.0.3/BlazeCraft2-0.0.3-macOS-x64.zip.sha256">.sha256</a></td>
     </tr>
-    <tr><td>Windows 10/11 (64-bit)</td><td class="pending">Coming later</td><td></td></tr>
-    <tr><td>Linux</td><td class="pending">Coming later</td><td></td></tr>
+    <tr>
+      <td>Linux (x86-64)</td>
+      <td><a href="https://github.com/xb14z3/BlazeCraft2-Website/releases/download/v0.0.3/BlazeCraft2-0.0.3-Linux-x64.tar.gz">BlazeCraft2-0.0.3-Linux-x64.tar.gz</a> (29.5 MB)</td>
+      <td><a href="https://github.com/xb14z3/BlazeCraft2-Website/releases/download/v0.0.3/BlazeCraft2-0.0.3-Linux-x64.tar.gz.sha256">.sha256</a></td>
+    </tr>
   </table>
+
+  <h3>Windows</h3>
+  <p>Extract the ZIP and run <code>BlazeCraft2\BlazeCraft2.exe</code>. Windows 10 or 11, 64-bit.</p>
+  <div class="note">The executable is not code-signed, so SmartScreen may show “Windows protected your PC”. Choose <em>More info → Run anyway</em>.</div>
+  <p>To check a download, run <code>Get-FileHash BlazeCraft2-0.0.3-Windows-x64.zip</code> in PowerShell and compare the hash with the <code>.sha256</code> file.</p>
 
   <h3>macOS</h3>
   <p>Extract the ZIP and open <code>BlazeCraft2.app</code> (move it to Applications if you like). macOS 14 (Sonoma) or later is required.</p>
   <div class="note">The app is not signed with an Apple Developer ID, so macOS blocks the first launch. Open the app once, then go to <em>System Settings → Privacy &amp; Security</em> and choose <em>Open Anyway</em>. Or run <code>xattr -dr com.apple.quarantine BlazeCraft2.app</code> in Terminal.</div>
-  <p>To check a download: <code>shasum -a 256 -c BlazeCraft2-0.0.2-macOS-arm64.zip.sha256</code></p>
+  <p>To check a download: <code>shasum -a 256 -c BlazeCraft2-0.0.3-macOS-arm64.zip.sha256</code></p>
+
+  <h3>Linux</h3>
+  <p>Run <code>tar -xzf BlazeCraft2-0.0.3-Linux-x64.tar.gz</code>, then <code>./BlazeCraft2/BlazeCraft2</code>. Needs a desktop session (X11 or Wayland) and glibc 2.35 or newer (Ubuntu 22.04, Debian 12, Fedora 36 or later).</p>
+  <p>To check a download: <code>sha256sum -c BlazeCraft2-0.0.3-Linux-x64.tar.gz.sha256</code></p>
 
   <h3>Saves</h3>
-  <p>The game keeps worlds and settings in <code>~/Library/Application Support/BlazeCraft2</code>, so updating means replacing the app. There are six save slots.</p>
+  <p>The game keeps worlds and settings in a per-user folder, so updating means replacing the game folder. There are six save slots.</p>
+  <table>
+    <tr><th>System</th><th>Save folder</th></tr>
+    <tr><td>Windows</td><td><code>%APPDATA%\BlazeCraft2</code></td></tr>
+    <tr><td>macOS</td><td><code>~/Library/Application Support/BlazeCraft2</code></td></tr>
+    <tr><td>Linux</td><td><code>~/.local/share/BlazeCraft2</code> (or <code>$XDG_DATA_HOME/BlazeCraft2</code>)</td></tr>
+  </table>
 </section>
 
 <section id="controls">
