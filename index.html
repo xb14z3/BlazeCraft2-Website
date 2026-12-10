@@ -15,7 +15,62 @@
     <p class="tag">A 2D sandbox survival game with procedural worlds, character progression, base automation and open-space exploration.</p>
     <a class="btn" href="#download">Download v0.0.3</a>
     <a class="btn alt" href="https://github.com/xb14z3/BlazeCraft2-Website/releases">All releases</a>
+    <span class="platforms">Windows · macOS · Linux — free</span>
   </div>
+
+  <section class="shots" id="screenshots" aria-roledescription="carousel" aria-label="Gameplay screenshots">
+    <div class="shots-stage" tabindex="0" aria-live="off">
+      <figure class="slide is-active" aria-roledescription="slide" aria-label="1 of 8">
+        <img src="assets/screenshots/01-village.webp" width="1200" height="700" alt="A village of three wooden cottages around a stone well in the Overworld plains, with the HUD, minimap and hotbar.">
+        <figcaption><strong>Explore</strong> Procedural Overworld biomes with villages, ruins and dungeons</figcaption>
+      </figure>
+      <figure class="slide" aria-roledescription="slide" aria-label="2 of 8">
+        <img src="assets/screenshots/02-combat.webp" width="1200" height="700" loading="lazy" alt="The player in iron armour holding a diamond sword while zombies, a skeleton archer, a spider and a creeper close in on a snowy hillside.">
+        <figcaption><strong>Fight</strong> Zombies, skeleton archers, spiders and creepers</figcaption>
+      </figure>
+      <figure class="slide" aria-roledescription="slide" aria-label="3 of 8">
+        <img src="assets/screenshots/03-crafting.webp" width="1200" height="700" loading="lazy" alt="The crafting table panel: inventory grid on the left, recipe list with categories such as Tools, Combat, Redstone and Machines on the right.">
+        <figcaption><strong>Craft</strong> Recipes for tools, armour, redstone and machines</figcaption>
+      </figure>
+      <figure class="slide" aria-roledescription="slide" aria-label="4 of 8">
+        <img src="assets/screenshots/04-skills.webp" width="1200" height="700" loading="lazy" alt="The Skills panel listing Double Jump, Swift Feet, Efficient Mining (unlocked) and further skills with their XP costs.">
+        <figcaption><strong>Progress</strong> Spend XP on permanent skills like Double Jump and Sword Spin</figcaption>
+      </figure>
+      <figure class="slide" aria-roledescription="slide" aria-label="5 of 8">
+        <img src="assets/screenshots/05-nether.webp" width="1200" height="700" loading="lazy" alt="A Nether fortress of dark nether bricks above netherrack and glowstone, with the Nether Colossus boss beside it.">
+        <figcaption><strong>Descend</strong> Nether fortresses and the Nether Colossus</figcaption>
+      </figure>
+      <figure class="slide" aria-roledescription="slide" aria-label="6 of 8">
+        <img src="assets/screenshots/06-aether.webp" width="1200" height="700" loading="lazy" alt="Pale floating islands of the Aether against a light blue sky, with the realm's low-gravity status panel.">
+        <figcaption><strong>Ascend</strong> Low-gravity floating islands of the Aether</figcaption>
+      </figure>
+      <figure class="slide" aria-roledescription="slide" aria-label="7 of 8">
+        <img src="assets/screenshots/07-space.webp" width="1200" height="700" loading="lazy" alt="A rocket lifting off from the green Overworld planet into open space, with the fuel gauge and nearest-destination readout.">
+        <figcaption><strong>Launch</strong> Fly your rocket through open space</figcaption>
+      </figure>
+      <figure class="slide" aria-roledescription="slide" aria-label="8 of 8">
+        <img src="assets/screenshots/08-fantasia.webp" width="1200" height="700" loading="lazy" alt="The purple crystal landscape of the planet Fantasia under a violet sky, with its gravity and atmosphere readout.">
+        <figcaption><strong>Land</strong> Nine destinations, each with its own gravity and resources</figcaption>
+      </figure>
+      <button class="shots-arrow prev" type="button" aria-label="Previous screenshot">&#8249;</button>
+      <button class="shots-arrow next" type="button" aria-label="Next screenshot">&#8250;</button>
+      <button class="shots-zoom" type="button" aria-label="Open screenshot full screen">&#x26F6;</button>
+    </div>
+    <div class="shots-bar">
+      <button class="shots-play" type="button" aria-pressed="false">Pause</button>
+      <div class="shots-dots" role="group" aria-label="Choose screenshot"></div>
+      <span class="shots-count" aria-hidden="true">1 / 8</span>
+    </div>
+    <p class="shots-note">Real screenshots from BlazeCraft2 v0.0.3.</p>
+  </section>
+
+  <dialog class="lightbox" aria-label="Screenshot viewer">
+    <img alt="">
+    <p class="lightbox-caption"></p>
+    <button class="lightbox-close" type="button" aria-label="Close">&#x2715;</button>
+    <button class="shots-arrow prev" type="button" aria-label="Previous screenshot">&#8249;</button>
+    <button class="shots-arrow next" type="button" aria-label="Next screenshot">&#8250;</button>
+  </dialog>
 </header>
 
 <nav class="top">
@@ -176,6 +231,8 @@
 <footer>
   <div class="wrap">BlazeCraft2 is a hobby game. Downloads are on the <a href="https://github.com/xb14z3/BlazeCraft2-Website/releases">Releases page</a>.</div>
 </footer>
+
+<script src="carousel.js" defer></script>
 
 </body>
 </html>
